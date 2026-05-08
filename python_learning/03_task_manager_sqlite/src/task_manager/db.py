@@ -121,12 +121,6 @@ class TaskRepository:
         Returns:
             True if the task existed and was deleted, False otherwise.
         """
-        # TODO: DELETE FROM tasks WHERE id = ?
-        # Steps:
-        #   1. cursor = conn.execute("DELETE FROM tasks WHERE id = ?", (task_id,))
-        #   2. Return cursor.rowcount > 0
-        #
-        # YOUR CODE HERE
 
         with self._connection() as conn:
             cursor = conn.execute("DELETE FROM tasks WHERE id = ?", (task_id,))

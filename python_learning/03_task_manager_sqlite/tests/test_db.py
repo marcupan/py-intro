@@ -27,7 +27,7 @@ def test_create_sets_id(repo: TaskRepository) -> None:
 
 
 def test_create_default_status(repo: TaskRepository) -> None:
-    """New tasks default to Status.TODO."""
+    """New tasks default to Status."""
     task = repo.create(Task(title="Default status task"))
     assert task.status == Status.TODO
 
