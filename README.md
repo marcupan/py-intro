@@ -34,14 +34,3 @@ that a JS developer has: generators, GIL, numpy, decorators, context managers.
 | numpy / pandas | ch14, project 06 |
 | Pydantic (vs Zod) | ch09, project 04 |
 | pytest (vs Jest) | ch12, project 09 |
-
-## Related Documentation
-
-- [Project plan & next steps](./docs/plan/README.md)
-- [Global roadmap](../../../career-path/core-track/00-roadmap.md) — Phase 0 (weeks 1-4)
-- [Skill path overview](../../README.md)
-- [Python track overview](../README.md)
-
-## Next Project
-
-After completing → [02-python-ai-intro](../02-python-ai-intro/)
